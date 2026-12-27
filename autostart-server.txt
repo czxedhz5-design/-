@@ -1,0 +1,6 @@
+@echo off
+rem 이 파일 이름을 autostart-server.bat 으로 바꾸고,
+rem Win+R > shell:startup 폴더에 넣어두면 컴퓨터 켤 때 서버가 자동으로 열려요.
+rem 더 쉬운 방법: app.py 창에서 "컴퓨터 켜질 때 자동 실행"에 체크하기
+cd /d "%~dp0"
+start "" pythonw app.py --autostart

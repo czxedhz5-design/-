@@ -1,0 +1,2 @@
+python remote_server.py
+pause
